@@ -1,26 +1,34 @@
 {
     "names": {
         "en": "360 Security DNS",
-        "cmn-CN": "360 安全 DNS",
-        "cmn-TW": "360 安全 DNS"
+        "zh-CN": "360 安全 DNS",
+        "zh-TW": "360 安全 DNS"
     },
     "notes": {
         "en": "Operated by 360 Digital Security Group",
-        "cmn-CN": "由 360 数字安全集团运营",
-        "cmn-TW": "由 360 數位安全集團營運"
+        "zh-CN": "由 360 数字安全集团运营",
+        "zh-TW": "由 360 數位安全集團營運",
+        "es": "Gestionado por 360 Digital Security Group",
+        "de": "Betrieben von der 360 Digital Security Group",
+        "fr": "Exploité par 360 Digital Security Group",
+        "tr": "360 Digital Security Group tarafından işletilir",
+        "ru": "Оператор — 360 Digital Security Group",
+        "uk": "Оператор — 360 Digital Security Group",
+        "ja": "360 Digital Security Group が運営"
+    },
+    "operator": {
+        "en": "360 Digital Security Group",
+        "de": "der 360 Digital Security Group",
+        "zh-CN": "360 数字安全集团",
+        "zh-TW": "360 數位安全集團"
     },
     "website": "https://sdns.360.net/dnsPublic.html",
     "region": "CN",
     "censorship": true,
     "variants": {
         "default": {
-            "ServerAddresses": [
-                "101.198.198.198",
-                "101.198.199.200"
-            ],
             "https": {
-                "ServerURLOrName": "https://doh.360.cn/dns-query",
-                "signature": "3045022100f90ba7ca7d511a93a55e81515b272275eb03ca520e2c42e948031bd32730f61c0220483d1c92c7903a498fdfddebbc6e6341911272f5067df7b779aadd6bf5639253"
+                "ServerURLOrName": "https://doh.360.cn/dns-query"
             }
         }
     }

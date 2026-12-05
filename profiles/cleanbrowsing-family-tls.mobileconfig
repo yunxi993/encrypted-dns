@@ -12,7 +12,7 @@
 				<key>ServerAddresses</key>
 				<array>
 					<string>2a0d:2a00:1::</string>
-					<string>2a0d:2a00:1::</string>
+					<string>2a0d:2a00:2::</string>
 					<string>185.228.169.168</string>
 					<string>185.228.168.168</string>
 				</array>
@@ -43,7 +43,7 @@ Filtering: yes</string>
 	<key>PayloadDisplayName</key>
 	<string>Cleanbrowsing Family Filter Encrypted DNS over TLS</string>
 	<key>PayloadIdentifier</key>
-	<string>com.paulmillr.apple-dns</string>
+	<string>com.paulmillr.apple-dns.cleanbrowsing-family-tls</string>
 	<key>PayloadRemovalDisallowed</key>
 	<false/>
 	<key>PayloadScope</key>

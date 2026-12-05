@@ -4,9 +4,17 @@
     },
     "notes": {
         "en": "Operated by French Data Network",
-        "cmn-CN": "由法国数据网络运营",
-        "cmn-TW": "由法國資料網路營運"
+        "zh-CN": "由法国数据网络运营",
+        "zh-TW": "由法國資料網路營運",
+        "es": "Gestionado por French Data Network",
+        "de": "Betrieben von French Data Network",
+        "fr": "Exploité par French Data Network",
+        "tr": "French Data Network tarafından işletilir",
+        "ru": "Оператор — French Data Network",
+        "uk": "Оператор — French Data Network",
+        "ja": "French Data Network が運営"
     },
+    "operator": "French Data Network",
     "website": "https://www.fdn.fr/actions/dns/",
     "region": "FR",
     "censorship": false,
@@ -14,17 +22,13 @@
         "default": {
             "ServerAddresses": [
                 "2001:910:800::12",
-                "2001:910:800::40",
-                "80.67.169.12",
-                "80.67.169.40"
+                "80.67.169.12"
             ],
             "https": {
-                "ServerURLOrName": "https://ns0.fdn.fr/dns-query",
-                "signature": "3045022100a1a6d757234a8f9ff6f1fe4a3abc91fdf530c78d0db7d35c5bff67fd5e2365c4022062c0f0d771db807fc7816f894c8ccdf9ac9b603ed241bdb66a93ffb1bce1468a"
+                "ServerURLOrName": "https://ns0.fdn.fr/dns-query"
             },
             "tls": {
-                "ServerURLOrName": "dns.fdn",
-                "signature": "3046022100c441f4a38172a52318b035c60fc245acb955a65b45a016a7021dd400e30455330221008b061e2ece16b93f3b5205947e5b2415c0d8412cb6e03bd50d47514bbeb6702c"
+                "ServerURLOrName": "ns0.fdn.fr"
             }
         }
     }

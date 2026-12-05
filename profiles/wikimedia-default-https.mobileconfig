@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>DNSSettings</key>
+			<dict>
+				<key>DNSProtocol</key>
+				<string>HTTPS</string>
+				<key>ServerAddresses</key>
+				<array>
+					<string>2001:67c:930::1</string>
+					<string>185.71.138.138</string>
+				</array>
+				<key>ServerURL</key>
+				<string>https://wikimedia-dns.org/dns-query</string>
+			</dict>
+			<key>PayloadDescription</key>
+			<string>Configures device to use Wikimedia DNS Encrypted DNS over HTTPS</string>
+			<key>PayloadDisplayName</key>
+			<string>Wikimedia DNS Encrypted DNS over HTTPS</string>
+			<key>PayloadIdentifier</key>
+			<string>com.apple.dnsSettings.managed.d5181f9a-3a09-5c90-af64-3a1065c9d8d8</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>D5181F9A-3A09-5C90-AF64-3A1065C9D8D8</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>ProhibitDisablement</key>
+			<false/>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Configures device to use Wikimedia DNS over HTTPS
+Operated by the Wikimedia Foundation. Beta service, no availability guarantees.
+Server location: 🇺🇸.
+Filtering: no</string>
+	<key>PayloadDisplayName</key>
+	<string>Wikimedia DNS Encrypted DNS over HTTPS</string>
+	<key>PayloadIdentifier</key>
+	<string>com.paulmillr.apple-dns.wikimedia-default-https</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>78ADA02A-59DB-5932-B8A6-B9ADC08810E4</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
